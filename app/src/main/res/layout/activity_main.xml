@@ -1,0 +1,154 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#101820"
+    android:padding="8dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:text="SMART SCIENTIFIC CALCULATOR"
+        android:textColor="#00E5FF"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/display"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="bottom|end"
+        android:padding="12dp"
+        android:text=""
+        android:textColor="#FFFFFF"
+        android:textSize="25sp"
+        android:maxLines="3" />
+
+    <TextView
+        android:id="@+id/result"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:gravity="center_vertical|end"
+        android:padding="12dp"
+        android:text="0"
+        android:textColor="#00E5FF"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <!-- Scientific Row 1 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/bSin" android:text="sin" style="@style/CalcButton"/>
+        <Button android:id="@+id/bCos" android:text="cos" style="@style/CalcButton"/>
+        <Button android:id="@+id/bTan" android:text="tan" style="@style/CalcButton"/>
+        <Button android:id="@+id/bLog" android:text="log" style="@style/CalcButton"/>
+        <Button android:id="@+id/bLn" android:text="ln" style="@style/CalcButton"/>
+        <Button android:id="@+id/bSqrt" android:text="√" style="@style/CalcButton"/>
+
+    </LinearLayout>
+
+    <!-- Scientific Row 2 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/bAsin" android:text="sin⁻¹" style="@style/CalcButton"/>
+        <Button android:id="@+id/bAcos" android:text="cos⁻¹" style="@style/CalcButton"/>
+        <Button android:id="@+id/bAtan" android:text="tan⁻¹" style="@style/CalcButton"/>
+        <Button android:id="@+id/bCubeRoot" android:text="∛" style="@style/CalcButton"/>
+        <Button android:id="@+id/bSquare" android:text="x²" style="@style/CalcButton"/>
+        <Button android:id="@+id/bCube" android:text="x³" style="@style/CalcButton"/>
+
+    </LinearLayout>
+
+    <!-- Scientific Row 3 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/bPower" android:text="xʸ" style="@style/CalcButton"/>
+        <Button android:id="@+id/bReciprocal" android:text="1/x" style="@style/CalcButton"/>
+        <Button android:id="@+id/bPi" android:text="π" style="@style/CalcButton"/>
+        <Button android:id="@+id/bE" android:text="e" style="@style/CalcButton"/>
+        <Button android:id="@+id/bFactorial" android:text="!" style="@style/CalcButton"/>
+        <Button android:id="@+id/bPercent" android:text="%" style="@style/CalcButton"/>
+
+    </LinearLayout>
+
+    <!-- Number Row 1 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/bOpen" android:text="(" style="@style/CalcButton"/>
+        <Button android:id="@+id/bClose" android:text=")" style="@style/CalcButton"/>
+        <Button android:id="@+id/bSeven" android:text="7" style="@style/CalcButton"/>
+        <Button android:id="@+id/bEight" android:text="8" style="@style/CalcButton"/>
+        <Button android:id="@+id/bNine" android:text="9" style="@style/CalcButton"/>
+        <Button android:id="@+id/bDivide" android:text="÷" style="@style/CalcButton"/>
+
+    </LinearLayout>
+
+    <!-- Number Row 2 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/bDelete" android:text="DEL" style="@style/CalcButton"/>
+        <Button android:id="@+id/bFour" android:text="4" style="@style/CalcButton"/>
+        <Button android:id="@+id/bFive" android:text="5" style="@style/CalcButton"/>
+        <Button android:id="@+id/bSix" android:text="6" style="@style/CalcButton"/>
+        <Button android:id="@+id/bMultiply" android:text="×" style="@style/CalcButton"/>
+        <Button android:id="@+id/bClear" android:text="AC" style="@style/CalcButton"/>
+
+    </LinearLayout>
+
+    <!-- Number Row 3 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/bOne" android:text="1" style="@style/CalcButton"/>
+        <Button android:id="@+id/bTwo" android:text="2" style="@style/CalcButton"/>
+        <Button android:id="@+id/bThree" android:text="3" style="@style/CalcButton"/>
+        <Button android:id="@+id/bMinus" android:text="−" style="@style/CalcButton"/>
+        <Button android:id="@+id/bMode" android:text="DEG" style="@style/CalcButton"/>
+        <Button android:id="@+id/bPlus" android:text="+" style="@style/CalcButton"/>
+
+    </LinearLayout>
+
+    <!-- Final Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button android:id="@+id/bZero" android:text="0" style="@style/CalcButton"/>
+        <Button android:id="@+id/bDot" android:text="." style="@style/CalcButton"/>
+
+        <Button
+            android:id="@+id/bEqual"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="4"
+            android:layout_margin="2dp"
+            android:text="="
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#009688"/>
+
+    </LinearLayout>
+
+</LinearLayout>
